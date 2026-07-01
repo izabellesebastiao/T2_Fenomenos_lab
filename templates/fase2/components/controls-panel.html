@@ -1,0 +1,54 @@
+<div class="bg-gray-900 border border-gray-800 rounded-xl p-4 space-y-4">
+  <span class="text-xs font-bold text-gray-400 uppercase tracking-wider block">// Ajuste de Configuração</span>
+
+  <div class="space-y-1">
+    <div class="flex justify-between items-center text-[11px]">
+      <span class="text-gray-400">Geometria do Tanque:</span>
+      <strong class="text-cyan-400" id="display-geometria">Cilindro</strong>
+    </div>
+    <div class="flex items-center gap-2">
+      <button id="btn-geo-cilindro"
+        class="flex-1 bg-gray-950 border border-cyan-500 text-cyan-400 text-xs rounded-lg p-2">Cilindro</button>
+      <button id="btn-geo-esfera"
+        class="flex-1 bg-gray-950 border border-gray-800 hover:border-cyan-500 text-gray-400 text-xs rounded-lg p-2">Esfera</button>
+    </div>
+  </div>
+
+  <div class="space-y-1">
+    <span class="text-[11px] text-gray-400 block">Material do Isolante:</span>
+    <select id="input-material"
+      class="w-full bg-gray-950 border border-gray-800 text-cyan-400 text-xs rounded-lg p-2 focus:outline-none focus:border-cyan-500">
+      <option value="aerogel" selected>Aerogel (k = 0,03 W/m·K)</option>
+      <option value="poliuretano">Poliuretano (k = 0,04 W/m·K)</option>
+      <option value="ceramica">Fibra cerâmica (k = 0,06 W/m·K)</option>
+    </select>
+  </div>
+
+  <div class="space-y-1">
+    <div class="flex justify-between items-center text-[11px]">
+      <span class="text-gray-400">Espessura do Isolamento:</span>
+      <strong class="text-cyan-400" id="display-espessura">30 mm</strong>
+    </div>
+    <div class="flex items-center gap-2">
+      <button id="btn-esp-menos"
+        class="bg-gray-950 border border-gray-800 hover:border-cyan-500 text-cyan-400 w-8 h-8 rounded-lg text-sm">−</button>
+      <input type="range" id="input-espessura" min="5" max="150" step="1" value="30"
+        class="w-full accent-cyan-400 h-1.5 bg-gray-800 rounded-lg cursor-pointer">
+      <button id="btn-esp-mais"
+        class="bg-gray-950 border border-gray-800 hover:border-cyan-500 text-cyan-400 w-8 h-8 rounded-lg text-sm">+</button>
+    </div>
+  </div>
+
+  <div class="space-y-1">
+    <div class="flex justify-between text-[11px]">
+      <span class="text-gray-400">Ambiente Externo:</span>
+      <strong class="text-cyan-400" id="display-ambiente">−120 °C</strong>
+    </div>
+    <input type="range" id="input-ambiente" min="-270" max="120" step="1" value="-120"
+      class="w-full accent-cyan-400 h-1.5 bg-gray-800 rounded-lg cursor-pointer">
+    <div class="flex justify-between text-[9px] text-gray-600">
+      <span>Espaço profundo</span>
+      <span>Próximo a uma estrela</span>
+    </div>
+  </div>
+</div>

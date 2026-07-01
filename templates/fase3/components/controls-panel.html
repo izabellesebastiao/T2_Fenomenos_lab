@@ -1,0 +1,58 @@
+<div class="bg-gray-900 border border-gray-800 rounded-xl p-4 space-y-4">
+  <span class="text-xs font-bold text-gray-400 uppercase tracking-wider block">// Ajuste de Configuração</span>
+
+  <div class="space-y-1">
+    <div class="flex justify-between items-center text-[11px]">
+      <span class="text-gray-400">Potência do Reator:</span>
+      <strong class="text-cyan-400" id="display-potencia">100 kW</strong>
+    </div>
+    <div class="flex items-center gap-2">
+      <button id="btn-pot-menos"
+        class="bg-gray-950 border border-gray-800 hover:border-cyan-500 text-cyan-400 w-8 h-8 rounded-lg text-sm">−</button>
+      <input type="range" id="input-potencia" min="20" max="150" step="5" value="100"
+        class="w-full accent-cyan-400 h-1.5 bg-gray-800 rounded-lg cursor-pointer">
+      <button id="btn-pot-mais"
+        class="bg-gray-950 border border-gray-800 hover:border-cyan-500 text-cyan-400 w-8 h-8 rounded-lg text-sm">+</button>
+    </div>
+  </div>
+
+  <div class="space-y-1">
+    <span class="text-[11px] text-gray-400 block">Material do Núcleo:</span>
+    <select id="input-material"
+      class="w-full bg-gray-950 border border-gray-800 text-cyan-400 text-xs rounded-lg p-2 focus:outline-none focus:border-cyan-500">
+      <option value="cobre">Cobre (k alta)</option>
+      <option value="aluminio" selected>Alumínio (k média)</option>
+      <option value="ceramica">Cerâmica (k baixa)</option>
+    </select>
+  </div>
+
+  <div class="space-y-1">
+    <div class="flex justify-between items-center text-[11px]">
+      <span class="text-gray-400">Fluxo do Refrigerante:</span>
+      <strong class="text-cyan-400" id="display-h">1000 W/m²·K</strong>
+    </div>
+    <div class="flex items-center gap-2">
+      <button id="btn-h-menos"
+        class="bg-gray-950 border border-gray-800 hover:border-cyan-500 text-cyan-400 w-8 h-8 rounded-lg text-sm">−</button>
+      <input type="range" id="input-h" min="300" max="2500" step="100" value="1000"
+        class="w-full accent-cyan-400 h-1.5 bg-gray-800 rounded-lg cursor-pointer">
+      <button id="btn-h-mais"
+        class="bg-gray-950 border border-gray-800 hover:border-cyan-500 text-cyan-400 w-8 h-8 rounded-lg text-sm">+</button>
+    </div>
+  </div>
+
+  <div class="space-y-1">
+    <div class="flex justify-between items-center text-[11px]">
+      <span class="text-gray-400">Raio do Núcleo:</span>
+      <strong class="text-cyan-400" id="display-raio">15 cm</strong>
+    </div>
+    <div class="flex items-center gap-2">
+      <button id="btn-raio-menos"
+        class="bg-gray-950 border border-gray-800 hover:border-cyan-500 text-cyan-400 w-8 h-8 rounded-lg text-sm">−</button>
+      <input type="range" id="input-raio" min="5" max="30" step="1" value="15"
+        class="w-full accent-cyan-400 h-1.5 bg-gray-800 rounded-lg cursor-pointer">
+      <button id="btn-raio-mais"
+        class="bg-gray-950 border border-gray-800 hover:border-cyan-500 text-cyan-400 w-8 h-8 rounded-lg text-sm">+</button>
+    </div>
+  </div>
+</div>

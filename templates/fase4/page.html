@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cockpit de Engenharia: Paradoxo do Raio Crítico</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    {{ styles_css }}
+  </style>
+</head>
+
+<body class="bg-gray-950 text-gray-100 font-mono min-h-screen flex flex-col justify-between p-4">
+
+  {% include "components/header.html" %}
+
+  <main class="flex-grow grid grid-cols-1 lg:grid-cols-12 gap-6 max-w-7xl mx-auto w-full items-stretch">
+
+    {% include "components/briefing.html" %}
+
+    <section class="lg:col-span-7 grid grid-cols-1 gap-4 items-stretch">
+
+      {% include "components/chart-panel.html" %}
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {% include "components/controls-panel.html" %}
+        {% include "components/telemetry-panel.html" %}
+      </div>
+    </section>
+
+  </main>
+
+  {% include "components/footer.html" %}
+
+  <script>
+    {{ nextphase_js }}
+  </script>
+  <script>
+    {{ chart_js }}
+  </script>
+  <script>
+    {{ quiz_js }}
+  </script>
+  <script>
+    {{ app_js }}
+  </script>
+</body>
+
+</html>

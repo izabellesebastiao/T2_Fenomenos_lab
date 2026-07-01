@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ThermoFluid Odyssey</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    {{ styles_css }}
+  </style>
+</head>
+
+<body class="bg-gray-950 text-gray-100 font-mono min-h-screen flex flex-col items-center p-4 space-y-4">
+
+  {% include "components/header.html" %}
+  {% include "components/scene.html" %}
+  {% include "components/briefing.html" %}
+  {% include "components/role-objective.html" %}
+  {% include "components/how-to-play.html" %}
+  {% include "components/concepts.html" %}
+  {% include "components/start.html" %}
+  {% include "components/footer.html" %}
+
+  <script>
+    {{ intro_js }}
+  </script>
+</body>
+
+</html>

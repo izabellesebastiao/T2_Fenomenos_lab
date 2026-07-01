@@ -1,0 +1,78 @@
+<section class="lg:col-span-5 bg-black border border-cyan-500/30 rounded-xl p-5 flex flex-col justify-between">
+  <div>
+    <h2 class="text-xs font-bold text-cyan-500 uppercase tracking-widest mb-3">// Terminal de Ordens de Borda</h2>
+
+    <div
+      class="text-gray-300 text-xs md:text-sm space-y-3 leading-relaxed bg-gray-950 p-4 rounded-lg border border-gray-900">
+      <p><strong>[ALERTA TÉRMICO]:</strong> Um cabo elétrico cilíndrico de cobre com raio de <span
+          class="text-yellow-400 font-bold">3 mm</span> está superaquecendo no ambiente de Marte.</p>
+      <p>A equipe técnica propôs adicionar uma camada de isolante térmico para protegê-lo. No entanto, em geometrias
+        cilíndricas, o tiro pode sair pela culatra devido ao efeito do <strong>Raio Crítico</strong>.</p>
+      <p class="text-cyan-400 font-semibold">Desafio de Calibração:</p>
+      <p>Utilize os controles do simulador ao lado para alterar as propriedades físicas. Em seguida, responda: O que
+        acontece se o raio externo final do cabo com isolante for menor do que o Raio Crítico (r_crit)?</p>
+    <p class="text-cyan-400 font-semibold">
+  // MODELO FÍSICO DO ISOLAMENTO CILÍNDRICO
+</p>
+
+<p>
+  O raio crítico representa o ponto onde a resistência térmica total do isolamento é mínima:
+  <span class="text-yellow-400">
+    rcrit = k/h
+  </span>
+</p>
+
+<p>
+  A resistência térmica por condução através do isolante é:
+  <span class="text-yellow-400">
+    Rcond = ln(r2/r1)/(2πk)
+  </span>
+</p>
+
+<p>
+  A resistência térmica por convecção na superfície externa é:
+  <span class="text-yellow-400">
+    Rconv = 1/(2πr2h)
+  </span>
+</p>
+
+<p>
+  A resistência térmica total do cabo é:
+  <span class="text-yellow-400">
+    Rtotal = Rcond + Rconv
+  </span>
+</p>
+
+<p>
+  O fluxo de calor é inversamente proporcional à resistência térmica:
+  <span class="text-yellow-400">
+    q = ΔT/Rtotal
+  </span>
+</p>
+
+<p class="text-green-400 font-semibold">
+  Se r2 &lt; rcrit, adicionar isolamento reduz a resistência total e aumenta a transferência de calor.
+</p>
+    </div>
+  </div>
+
+  <div class="border-t border-gray-900 pt-4 mt-4 space-y-2">
+    <button onclick="validarResposta(true)"
+      class="bg-gray-950 hover:bg-cyan-950/40 border border-gray-800 hover:border-cyan-500 p-3 rounded-lg text-left text-xs w-full transition-all block">
+      <span class="text-cyan-400 font-bold block mb-1">A) O fluxo de calor aumenta!</span>
+      A área de convecção cresce mais rápido que a espessura, diminuindo a resistência térmica total do sistema.
+    </button>
+    <button onclick="validarResposta(false)"
+      class="bg-gray-950 hover:bg-cyan-950/40 border border-gray-800 hover:border-cyan-500 p-3 rounded-lg text-left text-xs w-full transition-all block">
+      <span class="text-cyan-400 font-bold block mb-1">B) O fluxo de calor diminui sempre!</span>
+      Qualquer camada de isolante adicionada aumenta a barreira física contra a perda de calor por condução.
+    </button>
+
+    <div id="feedback-log" class="text-center text-xs font-bold mt-2 p-2 rounded hidden"></div>
+
+    <button id="btn-avancar" disabled
+      class="w-full mt-3 p-3 rounded-lg text-xs font-bold uppercase tracking-wider border transition-all duration-300 bg-gray-950 border-gray-800 text-gray-600 cursor-not-allowed">
+      Avançar para a próxima fase
+    </button>
+  </div>
+</section>

@@ -1,0 +1,125 @@
+<section class="lg:col-span-5 bg-black border border-cyan-500/30 rounded-xl p-5 flex flex-col justify-between">
+
+  <div>
+
+    <h2 class="text-xs font-bold text-cyan-500 uppercase tracking-widest mb-3">
+      // Terminal de Ordens de Borda
+    </h2>
+
+
+    <!-- BRIEFING DA MISSÃO -->
+    <div class="text-gray-300 text-xs md:text-sm space-y-3 leading-relaxed bg-gray-950 p-4 rounded-lg border border-gray-900">
+
+      <p>
+        <strong>[ALERTA TÉRMICO]:</strong>
+        Durante uma manobra espacial, a nave
+        <span class="text-yellow-400 font-bold">EXO-01</span>
+        sofreu danos na camada externa de proteção térmica.
+      </p>
+
+
+      <p>
+        O fluxo de calor está acima do limite operacional.
+        Temperatura interna da cabine:
+        <span class="text-yellow-400 font-bold">18 °C</span>.
+        Temperatura operacional desejada:
+        <span class="text-cyan-400 font-bold">22 °C</span>.
+      </p>
+
+
+      <p class="text-cyan-400 font-semibold">
+        Desafio de Calibração:
+      </p>
+
+
+      <p>
+        Escolha o material isolante, a espessura e o número de camadas da blindagem.
+        Reduza a transferência de calor mantendo a cabine na faixa segura,
+        utilizando a menor massa estrutural possível.
+      </p>
+
+    </div>
+
+
+    <!-- MODELO MATEMÁTICO -->
+    <div class="text-gray-300 text-xs md:text-sm space-y-2 leading-relaxed bg-gray-950 p-4 rounded-lg border border-cyan-500/20 mt-4">
+
+
+      <p class="text-cyan-400 font-semibold">
+        // MODELO FÍSICO DA BLINDAGEM TÉRMICA
+      </p>
+
+
+      <p>
+        Lei de Fourier:
+        <span class="text-yellow-400">
+          q'' = -k(dT/dx)
+        </span>
+      </p>
+
+
+      <p>
+        Parede plana em regime permanente:
+        <span class="text-yellow-400">
+          q = kA(Tint - Text)/L
+        </span>
+      </p>
+
+
+      <p>
+        Resistência térmica de condução:
+        <span class="text-yellow-400">
+          Rcond = L/(kA)
+        </span>
+      </p>
+
+
+      <p>
+        Fluxo de calor:
+        <span class="text-yellow-400">
+          q = ΔT/Rtotal
+        </span>
+      </p>
+
+
+      <p>
+        Blindagem multicamada:
+        <span class="text-yellow-400">
+          Rtotal = Rconv,int + ΣRcond + Rconv,ext
+        </span>
+      </p>
+
+
+      <p>
+        Resistência convectiva:
+        <span class="text-yellow-400">
+          Rconv = 1/(hA)
+        </span>
+      </p>
+
+
+      <p class="text-green-400 font-semibold">
+        Maior resistência térmica → menor transferência de calor.
+      </p>
+
+    </div>
+
+
+  </div>
+
+
+  <div class="border-t border-gray-900 pt-4 mt-4">
+
+    <div id="feedback-log"
+      class="text-xs font-bold p-3 rounded border text-left leading-relaxed transition-all duration-300">
+    </div>
+
+
+    <button id="btn-avancar" disabled
+      class="w-full mt-3 p-3 rounded-lg text-xs font-bold uppercase tracking-wider border transition-all duration-300 bg-gray-950 border-gray-800 text-gray-600 cursor-not-allowed">
+      Avançar para a próxima fase
+    </button>
+
+  </div>
+
+</section>

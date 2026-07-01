@@ -1,0 +1,83 @@
+<section class="lg:col-span-5 bg-black border border-cyan-500/30 rounded-xl p-5 flex flex-col justify-between">
+  <div>
+    <h2 class="text-xs font-bold text-cyan-500 uppercase tracking-widest mb-3">// Terminal de Ordens de Borda</h2>
+
+    <div
+      class="text-gray-300 text-xs md:text-sm space-y-3 leading-relaxed bg-gray-950 p-4 rounded-lg border border-gray-900">
+      <p><strong>[ALERTA DO RADIADOR]:</strong> O sistema de geração de energia da nave <span
+          class="text-yellow-400 font-bold">EXO-01</span> produz calor acima da capacidade atual de rejeição.</p>
+      <p>Os radiadores externos operam no limite. A temperatura dos equipamentos está <span
+          class="text-yellow-400 font-bold">18% acima do nominal</span>. A instalação de aletas pode aumentar a
+        área efetiva de troca térmica.</p>
+      <p class="text-cyan-400 font-semibold">Desafio de Calibração:</p>
+      <p>Escolha o material, o comprimento, a quantidade de aletas e a convecção externa. Projete a configuração
+        que remove o máximo de calor utilizando a menor quantidade de material.</p>
+        <p class="text-cyan-400 font-semibold">
+  // MODELO FÍSICO DO RADIADOR COM ALETAS
+</p>
+
+<p>
+  As aletas aumentam a área de transferência de calor por convecção:
+  <span class="text-yellow-400">
+    q = hA(Ts-T∞)
+  </span>
+</p>
+
+<p>
+  O parâmetro geométrico da aleta é definido por:
+  <span class="text-yellow-400">
+    m = √(hP/kAc)
+  </span>
+</p>
+
+<p>
+  Para uma aleta reta de seção constante:
+  <span class="text-yellow-400">
+    mL = m × L
+  </span>
+</p>
+
+<p>
+  O calor removido por uma aleta com ponta adiabática é:
+  <span class="text-yellow-400">
+    qf = √(hPkAc) θb tanh(mL)
+  </span>
+</p>
+
+<p>
+  A eficiência da aleta é:
+  <span class="text-yellow-400">
+    η = tanh(mL)/(mL)
+  </span>
+</p>
+
+<p>
+  O perfil de temperatura ao longo da aleta é:
+  <span class="text-yellow-400">
+    T(x)=T∞+θb cosh(m(L-x))/cosh(mL)
+  </span>
+</p>
+
+<p>
+  Para um conjunto de N aletas:
+  <span class="text-yellow-400">
+    qtotal = N·qf
+  </span>
+</p>
+
+<p class="text-green-400 font-semibold">
+  Maior área efetiva → maior rejeição de calor pelo radiador.
+</p>
+    </div>
+  </div>
+
+  <div class="border-t border-gray-900 pt-4 mt-4">
+    <div id="feedback-log"
+      class="text-xs font-bold p-3 rounded border text-left leading-relaxed transition-all duration-300">
+    </div>
+    <button id="btn-avancar" disabled
+      class="w-full mt-3 p-3 rounded-lg text-xs font-bold uppercase tracking-wider border transition-all duration-300 bg-gray-950 border-gray-800 text-gray-600 cursor-not-allowed">
+      Avançar para a próxima fase
+    </button>
+  </div>
+</section>

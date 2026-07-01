@@ -1,0 +1,21 @@
+<div class="bg-gray-900 border border-gray-800 rounded-xl p-4 space-y-4">
+  <span class="text-xs font-bold text-gray-400 uppercase tracking-wider block">// Ajuste de Variáveis</span>
+
+  <div class="space-y-1">
+    <div class="flex justify-between text-[11px]">
+      <span class="text-gray-400">Condutibilidade (k):</span>
+      <strong class="text-cyan-400" id="display-k">0.15 W/m.K</strong>
+    </div>
+    <input type="range" id="input-k" min="0.05" max="0.50" step="0.01" value="0.15"
+      class="w-full accent-cyan-400 h-1.5 bg-gray-800 rounded-lg cursor-pointer">
+  </div>
+
+  <div class="space-y-1">
+    <div class="flex justify-between text-[11px]">
+      <span class="text-gray-400">Convecção do Vento (h):</span>
+      <strong class="text-cyan-400" id="display-h">15 W/m².K</strong>
+    </div>
+    <input type="range" id="input-h" min="5" max="50" step="1" value="15"
+      class="w-full accent-cyan-400 h-1.5 bg-gray-800 rounded-lg cursor-pointer">
+  </div>
+</div>

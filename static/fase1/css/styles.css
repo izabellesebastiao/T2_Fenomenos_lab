@@ -1,0 +1,13 @@
+.neon-border {
+  box-shadow: 0 0 10px #00ffcc, inset 0 0 5px #00ffcc;
+}
+
+.neon-text {
+  text-shadow: 0 0 5px #00ffcc;
+}
+
+.neon-btn:hover {
+  box-shadow: 0 0 15px #00ffcc;
+  background-color: #00ffcc;
+  color: #000;
+}
